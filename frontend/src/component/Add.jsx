@@ -6,6 +6,8 @@ const AddTransactionModal = ({
     showModal,
     setShowModal,
     newTransaction,
+
+    
     setNewTransaction,
     handleAddTransaction,
     type = "both",
